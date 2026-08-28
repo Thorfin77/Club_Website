@@ -1,0 +1,128 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cyber × Backend Club</title>
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+<nav>
+  <div class="container nav-inner">
+    <a class="logo" href="#home">CYBER<span>×</span>BACKEND</a>
+    <div class="nav-links">
+      <a href="#tracks">Tracks</a><a href="#roadmap">Roadmap</a><a href="#badges">Badges</a>
+      <a href="#discord">Discord</a><a href="#leaderboard">Leaderboard</a>
+    </div>
+    <div class="nav-actions">
+      <button id="openLogin" class="btn ghost">Login</button>
+      <button id="openRegister" class="btn primary small">Join</button>
+      <button id="openDashboard" class="btn ghost hidden">Dashboard</button>
+      <button id="logoutBtn" class="btn ghost hidden">Logout</button>
+    </div>
+  </div>
+</nav>
+
+<header id="home" class="hero">
+  <div class="orb one"></div><div class="orb two"></div>
+  <div class="container hero-content">
+    <div class="badge-top">● CLUB PROGRAM · LEARN · BUILD · BREAK · SECURE</div>
+    <h1>Build it.<br><span>Break it.</span><br>Secure it.</h1>
+    <p>A community combining backend engineering and web security through lessons, labs, challenges, projects and a real member progression system.</p>
+    <div class="cta"><a class="btn primary" href="#tracks">Explore the club ↓</a><button id="heroJoin" class="btn">Create your member account</button></div>
+    <div class="scroll">SCROLL TO EXPLORE</div>
+  </div>
+</header>
+
+<section id="tracks"><div class="container">
+  <div class="section-head"><div><div class="kicker">01 · Core tracks</div><h2>Two tracks.<br>One skillset.</h2></div><p>Build applications, understand how they work, then learn how to test and secure them.</p></div>
+  <div class="track-grid">
+    <article class="track"><div class="track-top"><div class="icon">⌁</div><span class="tag">WEB SECURITY</span></div><h3>Web Pentesting</h3><p>HTTP, JavaScript, sessions, cookies, XSS, SQLi, labs and CTF practice.</p>
+      <div class="topic-list"><div class="topic">01 · Web & HTTP <small>Requests, responses, headers</small></div><div class="topic">02 · JavaScript <small>DOM, events & browser logic</small></div><div class="topic">03 · Sessions & Cookies <small>Authentication state</small></div><div class="topic">04 · XSS <small>Reflected, stored & DOM</small></div><div class="topic">05 · Labs <small>PortSwigger & CTFs</small></div></div>
+    </article>
+    <article class="track backend"><div class="track-top"><div class="icon">⌘</div><span class="tag">ENGINEERING</span></div><h3>Backend Development</h3><p>Databases, SQL, APIs, SQL injection awareness and AI-powered applications.</p>
+      <div class="topic-list"><div class="topic">01 · Database Fundamentals <small>Design & relationships</small></div><div class="topic">02 · SQL <small>Queries, joins & aggregation</small></div><div class="topic">03 · SQL Injection <small>Root cause & defense</small></div><div class="topic">04 · AI Models <small>Modern AI foundations</small></div><div class="topic">05 · AI Agents <small>Practical AI features</small></div></div>
+    </article>
+  </div>
+</div></section>
+
+<section id="roadmap"><div class="container">
+  <div class="section-head"><div><div class="kicker">02 · Learning flow</div><h2>From fundamentals<br>to exploitation.</h2></div><p>Theory becomes useful when it turns into practice. Each phase ends with a lab, challenge or project.</p></div>
+  <div class="roadmap">
+    <div class="step"><b>01</b><div><h3>Web Fundamentals</h3><p>HTML, CSS, JavaScript, browsers and architecture.</p></div></div>
+    <div class="step"><b>02</b><div><h3>HTTP</h3><p>Methods, headers, parameters and traffic analysis.</p></div></div>
+    <div class="step"><b>03</b><div><h3>JavaScript + Browser Logic</h3><p>DOM, events and client-side attack surface.</p></div></div>
+    <div class="step"><b>04</b><div><h3>Sessions & Cookies</h3><p>Authentication state and common security concerns.</p></div></div>
+    <div class="step"><b>05</b><div><h3>XSS + Labs</h3><p>Understand, exploit and mitigate XSS in controlled labs.</p></div></div>
+    <div class="step"><b>06</b><div><h3>Databases + SQL</h3><p>Data modeling, queries, joins and database logic.</p></div></div>
+    <div class="step"><b>07</b><div><h3>SQL Injection + Labs</h3><p>Root cause, safe testing and secure queries.</p></div></div>
+    <div class="step"><b>08</b><div><h3>AI Agents + Models</h3><p>Models, agents and modern application integration.</p></div></div>
+  </div>
+</div></section>
+
+<section id="badges"><div class="container">
+  <div class="section-head"><div><div class="kicker">03 · Progression</div><h2>Earn XP.<br>Unlock badges.</h2></div><p>Every member has a profile, XP, level, achievements and a visible club progression.</p></div>
+  <div class="badges-grid">
+    <div class="badge-card">🌱<h3>Rookie</h3><p>Welcome to the club.</p><b>0 XP</b></div>
+    <div class="badge-card">🧭<h3>Explorer</h3><p>Completed the fundamentals.</p><b>100 XP</b></div>
+    <div class="badge-card">🛡️<h3>Operator</h3><p>Consistent labs and challenges.</p><b>250 XP</b></div>
+    <div class="badge-card">⚡<h3>Specialist</h3><p>Strong technical progress.</p><b>500 XP</b></div>
+    <div class="badge-card">💎<h3>Elite</h3><p>High-level projects and challenges.</p><b>800 XP</b></div>
+    <div class="badge-card">👑<h3>Mentor</h3><p>Outstanding community contribution.</p><b>1200 XP</b></div>
+  </div>
+  <div class="points-box">
+    <h3>Example XP rules</h3>
+    <div class="xp-grid"><span>Session attendance <b>+10</b></span><span>Weekly task <b>+20</b></span><span>Lab completed <b>+30</b></span><span>Challenge solved <b>+50</b></span><span>Useful write-up <b>+60</b></span><span>Mini-project <b>+100</b></span><span>Help another member <b>+25</b></span></div>
+  </div>
+</div></section>
+
+<section id="leaderboard"><div class="container">
+  <div class="section-head"><div><div class="kicker">04 · Live data</div><h2>Club<br>leaderboard.</h2></div><p>This section is connected to the Django REST API. New members and XP changes appear here automatically.</p></div>
+  <div class="leaderboard-card"><div id="leaderboardList" class="loading">Loading members...</div></div>
+</div></section>
+
+<section id="discord"><div class="container">
+  <div class="section-head"><div><div class="kicker">05 · Community hub</div><h2>Everything happens<br>on Discord.</h2></div><p>Lessons, assignments, resources, voice sessions and community discussions live in one place.</p></div>
+  <div class="discord">
+    <div><h3>Build with us.</h3><p>Replace the invite below with your real Discord invite link.</p>
+      <div class="discord-list"><div>▸ <b>#week-program</b> — weekly roadmap</div><div>▸ <b>#assignments</b> — tasks & submissions</div><div>▸ <b>#homework</b> — questions</div><div>▸ <b>#linux-books</b> — resources</div><div>▸ <b>#competitive-programming</b> — coding</div><div>▸ <b>#cybersecurity</b> — security discussions</div><div>▸ 🎙️ <b>Study / Sessions</b> — live rooms</div></div>
+      <a class="btn primary" href="https://discord.gg/YOUR-INVITE" target="_blank">Join Discord ↗</a>
+    </div>
+    <div class="qr"><div class="qr-inner">QR<br>CODE</div><small>Replace with your Discord QR code.</small></div>
+  </div>
+</div></section>
+
+<section id="project"><div class="container">
+  <div class="project"><div><div class="kicker">06 · Capstone</div><h2>Attack Project</h2><p>Build a realistic application, test it in a controlled environment, fix the weaknesses and present the secure version.</p><div class="pills"><span>Backend API</span><span>Database</span><span>Authentication</span><span>XSS</span><span>SQLi</span><span>Security Report</span></div></div><div class="project-side"><div>01 — BUILD <small>Create the app.</small></div><div>02 — ATTACK <small>Test the lab.</small></div><div>03 — SECURE <small>Patch & retest.</small></div><div>04 — PRESENT <small>Show the result.</small></div></div></div>
+</div></section>
+</main>
+
+<footer><div class="container">CYBER × BACKEND CLUB · Build responsibly · Practice ethically · Secure by design</div></footer>
+
+<!-- AUTH MODAL -->
+<div id="authModal" class="modal hidden"><div class="modal-box">
+<button class="close" data-close="authModal">×</button>
+<div id="loginPanel"><div class="kicker">MEMBER ACCESS</div><h2>Welcome back.</h2><p class="muted">Login to view your XP, badges and achievements.</p>
+<form id="loginForm"><input name="username" placeholder="Username" required><input name="password" type="password" placeholder="Password" required><button class="btn primary full">Login</button><p id="loginError" class="error"></p></form>
+<p class="switch">New member? <button id="showRegister" class="link">Create account</button></p></div>
+<div id="registerPanel" class="hidden"><div class="kicker">JOIN THE CLUB</div><h2>Create account.</h2><p class="muted">Your profile starts at Rookie with 0 XP.</p>
+<form id="registerForm"><input name="display_name" placeholder="Display name" required><input name="username" placeholder="Username" required><input name="email" type="email" placeholder="Email" required><input name="password" type="password" placeholder="Password (8+ chars)" required><button class="btn primary full">Create account</button><p id="registerError" class="error"></p></form>
+<p class="switch">Already a member? <button id="showLogin" class="link">Login</button></p></div>
+</div></div>
+
+<!-- MEMBER DASHBOARD -->
+<div id="dashboardModal" class="modal hidden"><div class="modal-box dashboard">
+<button class="close" data-close="dashboardModal">×</button><div id="dashboardContent">Loading...</div></div></div>
+
+<!-- ADMIN DASHBOARD -->
+<div id="adminModal" class="modal hidden"><div class="modal-box admin-box">
+<button class="close" data-close="adminModal">×</button>
+<div class="kicker">ADMIN DASHBOARD</div><h2>Manage members.</h2><p class="muted">Award XP to a specific member. Badges are unlocked automatically when their XP reaches a threshold.</p>
+<div class="admin-layout"><div><label>Member</label><select id="memberSelect"></select></div><div><label>Points</label><input id="pointsInput" type="number" min="1" max="1000" value="30"></div><div class="wide"><label>Achievement / reason</label><input id="reasonInput" placeholder="Completed XSS Lab #1"></div></div>
+<button id="awardBtn" class="btn primary">Award points</button><p id="awardMessage"></p><div id="adminMembers" class="admin-members"></div>
+</div></div>
+
+<script src="{% static 'js/app.js' %}"></script>
+</body>
+</html>
